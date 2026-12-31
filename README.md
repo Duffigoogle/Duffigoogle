@@ -8,11 +8,9 @@
 ## My brief
 
 - 😄 Pronouns: ... He/Him
-- 🌱 I’m currently learning ... Web3.
+- 🌱 I’m currently on an un-ending learning streak ...
 - 👯 I’m looking to collaborate on ... Creative and solution-based projects.
-- 🔭 I'm a member of **Google Developer Group (GDG)** and I am open to work.
-- 🔭 I'm the Programs Lead for the Techrity Mentorship Project. 
-- 💬 Ask me about ... Software Engineering, Tech Mentorship, Web3, DApps. 
+- 💬 Ask me about ... Cloud, AI, Software Engineering, Open Source and Tech Mentorship. 
 <br>
 <br>
 <br>
